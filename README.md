@@ -1,6 +1,6 @@
 # Imersão Alura — Agente de IA com Google Gemini
 
-Projeto desenvolvido durante a **Imersão Dev | Agentes de IA com Gemini** da Alura.  
+Projeto desenvolvido durante a **Imersão Dev | Agentes de IA com Gemini** da Alura.
 Um agente de **Service Desk** que classifica automaticamente dúvidas sobre políticas internas de uma empresa usando o modelo `gemini-3.1-flash-lite` com saída estruturada.
 
 ## Funcionalidade
@@ -19,7 +19,7 @@ Além da decisão, o agente também retorna um nível de urgência (`BAIXA`, `ME
 
 ### 1. Abrir no Google Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anomalyco/alura-imersao-agentes-ia-gemini/blob/main/aula-01-triagem-service-desk.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angelorpt/ai-imersao-alura-agentes-ia-gemini-langchain/blob/main/aula-01-triagem-service-desk.ipynb)
 
 Ou faça upload manual do arquivo `.ipynb` para o [Google Colab](https://colab.research.google.com/).
 
